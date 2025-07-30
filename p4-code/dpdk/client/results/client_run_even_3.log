@@ -1,0 +1,136 @@
+EAL: Detected CPU lcores: 16
+EAL: Detected NUMA nodes: 1
+EAL: Detected shared linkage of DPDK
+EAL: Multi-process socket /var/run/dpdk/client3/mp_socket
+EAL: Selected IOVA mode 'PA'
+EAL: VFIO support initialized
+EAL: Probe PCI driver: mlx5_pci (15b3:1017) device: 0000:0a:00.0 (socket 0)
+EAL: Probe PCI driver: mlx5_pci (15b3:1017) device: 0000:0a:00.1 (socket 0)
+TELEMETRY: No legacy callbacks, legacy socket not created
+Packet size:446
+create mbuf pool
+create enabled ports
+	ports: 0 
+create enabled cores
+	cores: 12 13 
+set up 8 RX queues per port and 2 TX queues per port
+initiaze queues and start port 0, MAC address:B8:3F:D2:9F:2E:9A
+	port 0 link up - speed 100000 Mbps - full-duplex
+check link status finish: all ports are up
+1720973954 entering main loop on lcore 13 mode TX
+1720973954 entering main loop on lcore 12 mode TX
+1720973955
+throughput
+	core 0	tx: 15792299824	rx_c: 0	rx: 0	dropped: 3444110
+	core 1	tx: 15779676240	rx_c: 0	rx: 0	dropped: 3158113
+	total	tx: 31571976064	rx_c: 0	rx: 0	dropped: 6602223
+1720973956
+throughput
+	core 0	tx: 15803253584	rx_c: 0	rx: 0	dropped: 3702048
+	core 1	tx: 15789559600	rx_c: 0	rx: 0	dropped: 3485033
+	total	tx: 31592813184	rx_c: 0	rx: 0	dropped: 7187081
+1720973957
+throughput
+	core 0	tx: 15806814448	rx_c: 0	rx: 0	dropped: 3687188
+	core 1	tx: 15799321648	rx_c: 0	rx: 0	dropped: 3529533
+	total	tx: 31606136096	rx_c: 0	rx: 0	dropped: 7216721
+1720973958
+throughput
+	core 0	tx: 15815010144	rx_c: 0	rx: 0	dropped: 3738450
+	core 1	tx: 15819866192	rx_c: 0	rx: 0	dropped: 3792080
+	total	tx: 31634876336	rx_c: 0	rx: 0	dropped: 7530530
+1720973959
+throughput
+	core 0	tx: 15822788384	rx_c: 0	rx: 0	dropped: 3740529
+	core 1	tx: 15801819248	rx_c: 0	rx: 0	dropped: 3502508
+	total	tx: 31624607632	rx_c: 0	rx: 0	dropped: 7243037
+1720973960
+throughput
+	core 0	tx: 15809140784	rx_c: 0	rx: 0	dropped: 3324009
+	core 1	tx: 15810386016	rx_c: 0	rx: 0	dropped: 3479670
+	total	tx: 31619526800	rx_c: 0	rx: 0	dropped: 6803679
+1720973961
+throughput
+	core 0	tx: 15705022976	rx_c: 0	rx: 0	dropped: 3478931
+	core 1	tx: 15726687872	rx_c: 0	rx: 0	dropped: 3971384
+	total	tx: 31431710848	rx_c: 0	rx: 0	dropped: 7450315
+1720973962
+throughput
+	core 0	tx: 15316175200	rx_c: 0	rx: 0	dropped: 3457459
+	core 1	tx: 15318869040	rx_c: 0	rx: 0	dropped: 3539263
+	total	tx: 30635044240	rx_c: 0	rx: 0	dropped: 6996722
+1720973963
+throughput
+	core 0	tx: 11877008544	rx_c: 0	rx: 0	dropped: 5151413
+	core 1	tx: 11839294784	rx_c: 0	rx: 0	dropped: 4153842
+	total	tx: 23716303328	rx_c: 0	rx: 0	dropped: 9305255
+1720973964
+throughput
+	core 0	tx: 11862779360	rx_c: 0	rx: 0	dropped: 4770267
+	core 1	tx: 11839662288	rx_c: 0	rx: 0	dropped: 4137694
+	total	tx: 23702441648	rx_c: 0	rx: 0	dropped: 8907961
+1720973965
+throughput
+	core 0	tx: 11860449456	rx_c: 0	rx: 0	dropped: 4687429
+	core 1	tx: 11854787040	rx_c: 0	rx: 0	dropped: 4411512
+	total	tx: 23715236496	rx_c: 0	rx: 0	dropped: 9098941
+1720973966
+throughput
+	core 0	tx: 11859514640	rx_c: 0	rx: 0	dropped: 4732266
+	core 1	tx: 11847565408	rx_c: 0	rx: 0	dropped: 4271289
+	total	tx: 23707080048	rx_c: 0	rx: 0	dropped: 9003555
+1720973967
+throughput
+	core 0	tx: 11868698672	rx_c: 0	rx: 0	dropped: 4576315
+	core 1	tx: 11865805024	rx_c: 0	rx: 0	dropped: 4711058
+	total	tx: 23734503696	rx_c: 0	rx: 0	dropped: 9287373
+1720973968
+throughput
+	core 0	tx: 11862993440	rx_c: 0	rx: 0	dropped: 4414529
+	core 1	tx: 11856670944	rx_c: 0	rx: 0	dropped: 4612507
+	total	tx: 23719664384	rx_c: 0	rx: 0	dropped: 9027036
+1720973969
+throughput
+	core 0	tx: 11881839616	rx_c: 0	rx: 0	dropped: 4778416
+	core 1	tx: 11874910560	rx_c: 0	rx: 0	dropped: 4816238
+	total	tx: 23756750176	rx_c: 0	rx: 0	dropped: 9594654
+1720973970
+throughput
+	core 0	tx: 11856050112	rx_c: 0	rx: 0	dropped: 4435660
+	core 1	tx: 11869961744	rx_c: 0	rx: 0	dropped: 4857062
+	total	tx: 23726011856	rx_c: 0	rx: 0	dropped: 9292722
+1720973971
+throughput
+	core 0	tx: 11843223152	rx_c: 0	rx: 0	dropped: 4275993
+	core 1	tx: 11866251024	rx_c: 0	rx: 0	dropped: 4831056
+	total	tx: 23709474176	rx_c: 0	rx: 0	dropped: 9107049
+1720973972
+throughput
+	core 0	tx: 11834852624	rx_c: 0	rx: 0	dropped: 4125575
+	core 1	tx: 11849534944	rx_c: 0	rx: 0	dropped: 4490034
+	total	tx: 23684387568	rx_c: 0	rx: 0	dropped: 8615609
+1720973973
+throughput
+	core 0	tx: 11842192000	rx_c: 0	rx: 0	dropped: 4198860
+	core 1	tx: 11843587088	rx_c: 0	rx: 0	dropped: 4261728
+	total	tx: 23685779088	rx_c: 0	rx: 0	dropped: 8460588
+1720973974
+throughput
+	core 0	tx: 11854719248	rx_c: 0	rx: 0	dropped: 4348390
+	core 1	tx: 11845813520	rx_c: 0	rx: 0	dropped: 4403360
+	total	tx: 23700532768	rx_c: 0	rx: 0	dropped: 8751750
+1720973975
+throughput
+	core 0	tx: 11859279152	rx_c: 0	rx: 0	dropped: 4758864
+	core 1	tx: 11852221648	rx_c: 0	rx: 0	dropped: 4141479
+	total	tx: 23711500800	rx_c: 0	rx: 0	dropped: 8900343
+1720973976
+throughput
+	core 0	tx: 11869868976	rx_c: 0	rx: 0	dropped: 4803231
+	core 1	tx: 11857552240	rx_c: 0	rx: 0	dropped: 4371308
+	total	tx: 23727421216	rx_c: 0	rx: 0	dropped: 9174603
+1720973977
+throughput
+	core 0	tx: 11852967360	rx_c: 0	rx: 0	dropped: 4465559
+	core 1	tx: 11856010864	rx_c: 0	rx: 0	dropped: 4477883
+	total	tx: 23708978224	rx_c: 0	rx: 0	dropped: 8943442

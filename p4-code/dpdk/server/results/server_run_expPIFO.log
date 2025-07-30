@@ -1,0 +1,2562 @@
+EAL: Detected CPU lcores: 56
+EAL: Detected NUMA nodes: 1
+EAL: Detected shared linkage of DPDK
+EAL: Multi-process socket /var/run/dpdk/rte/mp_socket
+EAL: Selected IOVA mode 'PA'
+EAL: VFIO support initialized
+EAL: Probe PCI driver: mlx5_pci (15b3:1017) device: 0000:ac:00.0 (socket 0)
+EAL: Probe PCI driver: mlx5_pci (15b3:1017) device: 0000:ac:00.1 (socket 0)
+TELEMETRY: No legacy callbacks, legacy socket not created
+parsed arguments: port mask: 7, backend id: 0
+create mbuf pool
+create enabled ports
+	ports: 0 1 
+create enabled cores
+	cores: 1 2 3 4 5 6 7 8 set up 16 RX queues per port and 4 TX queues per port
+initiaze queues and start port 0, MAC address:B8:3F:D2:B0:D7:78
+initiaze queues and start port 1, MAC address:B8:3F:D2:B0:D7:79
+	port 0 link up - speed 100000 Mbps - full-duplex
+	port 1 link up - speed 100000 Mbps - full-duplex
+check link status finish: all ports are up
+finish initialization
+==============================
+1720972706 entering RX loop (master loop) on lcore 2
+1720972706 entering RX loop (master loop) on lcore 3
+1720972706 entering RX loop (master loop) on lcore 4
+1720972706 entering RX loop (master loop) on lcore 5
+1720972706 entering RX loop (master loop) on lcore 6
+1720972706 entering RX loop (master loop) on lcore 7
+1720972706 entering RX loop (master loop) on lcore 8
+1720972706 entering RX loop (master loop) on lcore 1
+1720972707
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972707
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972707
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 6218966912	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 6219081088	dropped: 0
+1720972707
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402631616	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972708
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972708
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402731520	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972708
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402631616	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972708
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402674432	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972709
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402688704	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972709
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972709
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402717248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972709
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402717248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972710
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402517440	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402517440	dropped: 0
+1720972710
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402731520	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972710
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972710
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402688704	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972711
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402674432	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972711
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972711
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402717248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972711
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972712
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402717248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972712
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402645888	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972712
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972712
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972713
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402660160	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972713
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972713
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402731520	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972713
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402631616	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972714
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402674432	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972714
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402688704	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972714
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402617344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972714
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 14402745792	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972715
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 10211444736	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4191172608	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972715
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7231094336	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7171523008	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972715
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7230409280	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7172265152	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972715
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7122826944	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7279790400	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972716
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7211898496	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7190847296	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972716
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7212069760	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7190547584	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972716
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7196898624	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7205718720	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972716
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7198782528	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7203963264	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972717
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7187207936	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7215409408	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972717
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7207060288	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7195685504	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972717
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7201993728	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7200623616	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972717
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7196855808	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7205761536	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972718
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7138697408	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7264048384	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972718
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7232464448	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7170152896	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972718
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7213083072	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7189534272	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972718
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7208401856	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7194286848	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972719
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7227740416	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7174876928	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972719
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7210499840	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7192245952	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972719
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7214196288	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7188421056	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972719
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7232036288	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7170695232	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972720
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7208430400	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7194201216	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972720
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7199324864	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7203292480	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972720
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7221674816	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7180942528	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972720
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7200937600	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7201808192	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972721
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7238130432	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7164486912	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972721
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7213554048	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7189191744	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972721
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7202379072	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7200238272	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972721
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7217221952	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7185395392	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972722
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7208401856	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7194343936	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972722
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7198654080	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7203963264	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972722
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7225028736	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7177717056	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972722
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 7202279168	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 7200338176	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972723
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 6012037184	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 6013806912	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 2376773248	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972723
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4806581248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4807294848	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4788812608	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972723
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4798888640	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4803127424	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4800601280	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972723
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4805468032	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4808222528	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4788941056	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972724
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4805168320	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4797861056	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4799702144	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972724
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4805268224	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4803812480	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4793536640	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972724
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4800515648	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4806638336	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4795591808	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972724
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4807437568	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4796291136	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4798888640	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972725
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4805839104	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4804197824	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4792594688	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972725
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4808350976	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4803812480	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4790496704	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972725
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4801500416	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4800801088	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4800315840	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972725
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4800815360	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4804411904	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4797390080	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972726
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4803584128	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4795563264	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4803598400	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972726
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4800472832	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4799088448	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4803056064	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972726
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4801343424	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4800515648	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4800886720	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972726
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4799045632	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4798274944	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4805296768	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972727
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4800101760	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4798945728	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4803584128	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972727
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4803926656	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4797489984	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4801243520	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972727
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4797646976	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4794507136	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4810463232	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972727
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4807780096	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4789469120	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4805496576	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972728
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4800943808	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4791966720	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4809706816	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972728
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4793365376	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4795520448	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4813731520	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972728
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4795991424	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4793665088	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4813089280	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972728
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4799430976	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4784959168	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4818227200	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972729
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4797432896	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4795848704	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4809335744	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972729
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4794350144	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4802627904	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4805724928	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972729
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4795977152	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4807137856	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4799502336	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972729
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4795691712	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4802585088	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4804483264	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402760064	dropped: 0
+1720972730
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4781219904	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4812889472	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4808493696	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402603072	dropped: 0
+1720972730
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4792880128	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4796333952	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4813403264	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972730
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4813488896	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4789226496	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4799987584	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972730
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4805125504	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4785572864	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4811918976	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972731
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 4511022400	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 4482735296	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 4500346944	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 908569792	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972731
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609631424	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3592148224	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3608289856	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3592619200	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972731
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605478272	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3605192832	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598713344	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593232896	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972731
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605620992	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3601681920	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598613440	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596800896	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972732
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602381248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3599426944	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601781824	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3599027328	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972732
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606962560	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3602209984	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3590464128	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3602980672	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972732
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603537280	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3596087296	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3597357504	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3605720896	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972732
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607961600	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3601553472	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3600311808	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3592790464	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402631616	dropped: 0
+1720972733
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607747520	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3593860864	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3595673408	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3605449728	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972733
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3600582976	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3597771392	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3595188160	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3609074816	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972733
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602409792	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3597642944	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3603480192	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3599084416	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972733
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606748480	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3596215744	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3600097728	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3599683840	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972734
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3601410752	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600768512	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598085376	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3602352704	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972734
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3604536320	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600854144	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3603180480	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3594046400	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972734
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605920704	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3598299456	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3599541120	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3598955968	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972734
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603608640	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600340352	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598442176	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3600340352	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402745792	dropped: 0
+1720972735
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3599298496	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3611001536	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3595587776	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596729536	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972735
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609517248	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3602167168	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3589536448	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3601396480	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972735
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609431616	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3607462080	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3593033088	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3592733376	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972735
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3601425024	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3610701824	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3592633472	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3597942656	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972736
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3610659008	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3614369728	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3590321408	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3587267200	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972736
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3601881728	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3605421184	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601182400	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3594132032	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972736
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602752320	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3609345984	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3592490752	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3598128192	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972736
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609745600	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3608618112	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3596857984	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3587395648	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972737
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3597600128	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3606477312	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3599769472	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3598870336	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972737
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3610587648	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3604322240	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3593818048	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593889408	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972737
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606791296	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3607747520	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3594203392	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593960768	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972737
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602837952	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3608660928	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3596857984	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3594303296	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972738
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3612014848	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3593232896	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601910272	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3595459328	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972738
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607961600	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600540160	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598813248	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3595387968	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972738
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607861696	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3597828480	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3609988224	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3586938944	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972738
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609331712	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3598228096	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3591962688	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3603094848	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972739
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3604807488	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3602124352	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3602138624	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593646784	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972739
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603408832	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3603009216	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3605235648	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3590963648	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972739
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3608189952	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3597086336	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601068224	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596329920	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972739
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605406912	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600340352	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3600425984	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596643904	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402817152	dropped: 0
+1720972740
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3609103360	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3596087296	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3607062464	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3590235776	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402503168	dropped: 0
+1720972740
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607019648	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3596344192	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3597428864	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3601938816	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402731520	dropped: 0
+1720972740
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607404992	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3598228096	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601225216	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3595759040	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972740
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602452608	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3603394560	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3608047232	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3588765760	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972741
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606405952	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3591192000	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3600797056	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3604265152	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972741
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607804608	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3605078656	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3606448768	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3583285312	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972741
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603665728	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3599013056	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3609645696	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3590349952	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972741
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606548672	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3599769472	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3594074944	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3602267072	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972742
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603737088	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3594760000	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3604193792	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3599926464	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972742
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3603380288	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3594931264	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3607847424	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596529728	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972742
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3608789376	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3599869376	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3593589696	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3600397440	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972742
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605506816	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3600425984	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3606662848	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3590078784	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402702976	dropped: 0
+1720972743
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3605050112	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3606134784	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3601767552	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3589707712	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402660160	dropped: 0
+1720972743
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607975872	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3594346112	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3599526848	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3600768512	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972743
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3607290816	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3602152896	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3600996864	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3592276672	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972743
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3601510656	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3605449728	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3606605760	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3589051200	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972744
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606463040	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3598955968	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3596244288	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3600954048	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972744
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3604650496	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3605578176	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3606220416	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3586268160	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972744
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3594032128	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3593818048	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3615896832	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3598870336	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972744
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3606077696	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3606691392	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3598328000	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3591577344	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402674432	dropped: 0
+1720972745
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3599312768	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3604978752	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3605078656	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593318528	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402688704	dropped: 0
+1720972745
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3602366976	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3611857856	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3594774272	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3593618240	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972745
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3599227136	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3606777024	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3596144384	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3600568704	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972745
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3598156736	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3613399232	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3599369856	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3591691520	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402617344	dropped: 0
+1720972746
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3599712384	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3611329792	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3595273792	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3596401280	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402717248	dropped: 0
+1720972746
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3600911232	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3614255552	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3590021696	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3597457408	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 14402645888	dropped: 0
+1720972746
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 3389985344	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 3397520960	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 3389214656	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 3377226176	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 13553947136	dropped: 0
+1720972746
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972747
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972747
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972747
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972747
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972748
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972748
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972748
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972748
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972749
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972749
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972749
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972749
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972750
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972750
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972750
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972750
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972751
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972751
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972751
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972751
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972752
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972752
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972752
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972752
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972753
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972753
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972753
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972753
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972754
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972754
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972754
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972754
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972755
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972755
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972755
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972755
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972756
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972756
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972756
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972756
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972757
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972757
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972757
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972757
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972758
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972758
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972758
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972758
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972759
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972759
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
+1720972759
+throughput
+	core 0	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 1	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 2	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 3	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 4	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 5	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 6	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 7	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	core 8	tx: 0	rx: 0	rx_read: 0	rx_write: 0	dropped: 0
+	total	tx: 0	rx: 0	dropped: 0
