@@ -4,6 +4,19 @@
 ## Quick start
 
 Run `./run_experiments.sh` to compile and execute all simulations. This will generate the plots used in the paper.
+* **Running simulations for Figures 8 and 9**  
+  These experiments use very large buffer sizes, e.g., 4294967296, and require sufficient JVM heap memory. *Tested on macOS and Linux.* 
+
+  - Check your JVM heap size:  
+    ```bash
+    java -XX:+PrintFlagsFinal -version | grep HeapSize
+    ```  
+
+  - If `MaxHeapSize` is high enough, the experiments will run without issue.  
+
+  - If not, lower `output_port_max_size_packets` in the properties files located at:  
+    - `projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_infi`  
+    - `projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_infi`
 
 ## How to build and run ExpPIFO
 
