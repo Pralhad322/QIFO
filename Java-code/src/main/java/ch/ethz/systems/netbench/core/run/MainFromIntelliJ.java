@@ -128,7 +128,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_infi/11100/PIFO.properties"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_infi/14150/PIFO.properties"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_infi/19000/PIFO.properties"});
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/analyze.py", true);
 
                 // Figure 9: experiments for large queue size with the datamining workload
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_infi/4000/EXPPIFO.properties", "window_size=5000"});
@@ -146,7 +146,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_infi/22500/PIFO.properties"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_infi/37000/PIFO.properties"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_infi/60000/PIFO.properties"});
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_infi/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_infi/analyze.py", true);
 
                 // No extra experiments is needed for Figures 10, 11, and 12
 
@@ -207,7 +207,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_window/11100/EXPPIFO_1000000w.properties", "window_size=1000000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_window/14150/EXPPIFO_1000000w.properties", "window_size=1000000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_window/19000/EXPPIFO_1000000w.properties", "window_size=1000000"});
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_window/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_window/analyze.py", true);
 
                 //  Figure 15: experiments data mining  for various window size
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_window/4000/EXPPIFO_10w.properties", "window_size=10"});
@@ -266,7 +266,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_window/37000/EXPPIFO_1000000w.properties", "window_size=1000000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_window/60000/EXPPIFO_1000000w.properties", "window_size=1000000"});
 
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_window/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_window/analyze.py", true);
 
 
                 // Figure 16: Experiments for different queue numbers
@@ -293,7 +293,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_Q/11100/EXPPIFO_16Q.properties", "window_size=5000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_Q/14150/EXPPIFO_16Q.properties", "window_size=5000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_Q/19000/EXPPIFO_16Q.properties", "window_size=5000"});
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_Q/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_Q/analyze.py", true);
 
 
                 // Figure 17:  Experiments for datamining workload with different queue size - window=5000
@@ -321,7 +321,7 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_Q/37000/EXPPIFO_16Q.properties", "window_size=5000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_Q/60000/EXPPIFO_16Q.properties", "window_size=5000"});
 
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_Q/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_Q/analyze.py", true);
 
 
 //                //     Experiments for 8 queues - window=5000
@@ -332,7 +332,7 @@ public class MainFromIntelliJ {
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload/22500/EXPPIFO.properties" , "window_size=5000"});
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload/37000/EXPPIFO.properties" , "window_size=5000"});
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload/60000/EXPPIFO.properties" , "window_size=5000"});
-//                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload/analyze.py", true);
+//                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload/analyze.py", true);
 
 //
 //                // Experiments for 8 queues
@@ -343,7 +343,7 @@ public class MainFromIntelliJ {
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload/11100/EXPPIFO.properties" , "window_size=5000"});
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload/14150/EXPPIFO.properties" , "window_size=5000"});
 //                MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload/19000/EXPPIFO.properties" , "window_size=5000"});
-//                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze.py", true);
+//                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze.py", true);
 
 
                 /* Figure 13a: Fairness: FCT statistics for all flows at different loads, over the web search workload */
@@ -497,6 +497,6 @@ public class MainFromIntelliJ {
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/queue_analysis/19000/EXPPIFOWFQ_24.properties" , "window_size=5000"});
                 MainFromProperties.main(new String[]{"projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/queue_analysis/19000/EXPPIFOWFQ_32.properties" , "window_size=5000"});
 
-                MainFromProperties.runCommand("python3.9 projects/exppifo/plots/exppifo_evaluation/fairness/analyze.py", true);
+                MainFromProperties.runCommand("Python3 projects/exppifo/plots/exppifo_evaluation/fairness/analyze.py", true);
         }
 }

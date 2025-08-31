@@ -13,9 +13,9 @@ eval_sim() {
   fi
 }
 
-# Wrapper for Python3.9 plotting
+# Wrapper for Python3 plotting
 eval_plot() {
-  python3.9 "$1"
+  Python3 "$1"
 }
 
 # -------- Figure 4 --------
