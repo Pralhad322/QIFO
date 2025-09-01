@@ -15,7 +15,7 @@ eval_sim() {
 
 # Wrapper for Python3 plotting
 eval_plot() {
-  Python3 "$1"
+  python3 "$1"
 }
 
 # -------- Figure 4 --------
@@ -34,7 +34,6 @@ done
 eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze.py
 eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze_packetDrops.py
 eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze_packetDrops_PerQueue.py
-eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze-throughput.py
 eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/analyze-throughput.py
 eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/FCT-sep.py
 
@@ -94,7 +93,7 @@ eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload
 # -------- Figure 16 --------
 QUEUE_COUNTS=(4Q 8Q 16Q)
 for q in "${QUEUE_COUNTS[@]}"; do
-  for w in 3600 5200 7000 8900 11100 14150 19000;; do
+  for w in 3600 5200 7000 8900 11100 14150 19000; do
     echo "Running: $w $q"
     java -jar -ea NetBench.jar projects/exppifo/runs/exppifo_evaluation/pFabric/web_search_workload_Q/${w}/EXPPIFO_${q}.properties window_size=5000
   done
@@ -106,7 +105,7 @@ eval_plot projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_
 # Figure 17: Experiments for datamining workload with different queue size - window=5000
 
 for q in "${QUEUE_COUNTS[@]}"; do
-  for w in 4000 6000 10000 15000 22500 37000 60000"; do
+  for w in 4000 6000 10000 15000 22500 37000 60000; do
     echo "Running: $w $q"
     java -jar -ea NetBench.jar projects/exppifo/runs/exppifo_evaluation/pFabric/data_mining_workload_Q/${w}/EXPPIFO_${q}.properties window_size=5000
   done
@@ -132,8 +131,9 @@ eval_plot projects/exppifo/plots/exppifo_evaluation/fairness/web_search_workload
 for rate in 3600 5200 7000 8900 11100 14150 19000; do
   for algo in PIFOWFQ SPPIFOWFQ AFQ; do
     for q in 8 16 24 32; do
-    eval_sim projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/queue_analysis/${rate}/${algo}_${q}.properties
+      eval_sim projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/queue_analysis/${rate}/${algo}_${q}.properties
+      eval_sim projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/${rate}/EXPPIFOWFQ_${q}.properties window_size=5000
+    done
   done
-  eval_sim projects/exppifo/runs/exppifo_evaluation/fairness/web_search_workload/${rate}/EXPPIFOWFQ__${q}.properties window_size=5000
 done
 eval_plot projects/exppifo/plots/exppifo_evaluation/fairness/web_search_workload/fairness-afq.py
