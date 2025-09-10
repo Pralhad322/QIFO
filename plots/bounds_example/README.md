@@ -1,6 +1,6 @@
 ## Plot CDF Notice
 
-The output files required to generate the plots in Figure 4 (b,c,d) are quite large—each approximately **8GB** in size. To keep this repository lightweight and accessible, we have chosen **not to upload** these output files here.
+The output files required to generate the plots in Figure 4 (b,c,d) are quite large—each approximately **8GB** in size. To keep this repository lightweight and accessible, we have chosen **to upload** these output files [here](https://doi.org/10.5281/zenodo.17052725).
 
 If you wish to reproduce the results and generate the plots yourself, please run the following commands to generate the necessary data:
 
