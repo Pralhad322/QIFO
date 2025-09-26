@@ -1,6 +1,10 @@
 package ch.ethz.systems.netbench.core.run;
 
 
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.Map;
+
 import ch.ethz.systems.netbench.core.Simulator;
 import ch.ethz.systems.netbench.core.config.BaseAllowedProperties;
 import ch.ethz.systems.netbench.core.config.NBProperties;
@@ -15,10 +19,6 @@ import ch.ethz.systems.netbench.core.run.infrastructure.BaseInitializer;
 import ch.ethz.systems.netbench.core.run.routing.RoutingPopulator;
 import ch.ethz.systems.netbench.core.run.traffic.TrafficPlanner;
 import ch.ethz.systems.netbench.core.utility.UnitConverter;
-
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.util.Map;
 
 public class MainFromProperties {
 
@@ -268,8 +268,10 @@ public class MainFromProperties {
 
             // Read the output from the command
             String s;
-            while ((s = stdInput.readLine()) != null && !showOutput) {
-                System.out.println(s);
+            while ((s = stdInput.readLine()) != null) {
+                if (showOutput) {
+                    System.out.println(s);
+                }
             }
 
             // Read any errors from the attempted command
@@ -278,13 +280,20 @@ public class MainFromProperties {
             }
 
             // Wait for the command thread to be ended
-            p.waitFor();
+            int exitCode = p.waitFor();
             p.destroy();
+
+            if (exitCode != 0) {
+                throw new RuntimeException("Command failed with exit code " + exitCode + ": " + cmd);
+            }
 
             System.out.println("... command has been executed (any output is shown above).");
 
-        } catch (Exception e) {
-            throw new RuntimeException("Command failed: " + cmd);
+        } catch (java.io.IOException e) {
+            throw new RuntimeException("Command failed due to IO error: " + cmd, e);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new RuntimeException("Command interrupted: " + cmd, e);
         }
 
     }

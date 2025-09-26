@@ -21,7 +21,7 @@ ExpPIFO_large_dm_16queue=[]
 
 set_paper_FCT()
 markers=['s', 'o', 'D', '^', 'v', 'x','P']
-file = "pFabric_less_100KB_99th_fct_ms_dm_Q.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_Q/pFabric_less_100KB_99th_fct_ms_dm_Q.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):
@@ -32,7 +32,7 @@ for i, line in enumerate(lines[1:]):
         ExpPIFO_99FCT_dm_16queue.append(float(l[3]))
 
 
-file = "pFabric_less_100KB_mean_fct_ms_dm_Q.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_Q/pFabric_less_100KB_mean_fct_ms_dm_Q.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):
@@ -43,7 +43,7 @@ for i, line in enumerate(lines[1:]):
         ExpPIFO_mean_small_dm_16queue.append(float(l[3]))
     
 
-file = "pFabric_geq_1MB_mean_fct_ms_dm_Q.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_Q/pFabric_geq_1MB_mean_fct_ms_dm_Q.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):

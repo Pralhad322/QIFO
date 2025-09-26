@@ -43,18 +43,18 @@ def set_leg_fontsize(size):
   rc('legend', fontsize=size)
 
 def set_paper_TEL():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':8.5})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=8.5)
   rc('figure', figsize=(3.03,1.97))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':11})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(3.33,2.22))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -62,9 +62,9 @@ def set_paper_rcs():
   rc('lines', linewidth=0.5)
 
 def set_paper_rcs_powerBounds():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':12})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(7.72,2.22))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -72,18 +72,18 @@ def set_paper_rcs_powerBounds():
   rc('lines', linewidth=0.5)
 
 def set_paper_FCT():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=8.5)
   rc('figure', figsize=(4.25,2.82))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_Bar():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':11})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(4.83,2.282))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -91,9 +91,9 @@ def set_paper_Bar():
   rc('lines', linewidth=0.5)
 
 def set_paper_BarExtended():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':11})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(5.33,1.82))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -101,27 +101,27 @@ def set_paper_BarExtended():
   rc('lines', linewidth=0.5)
 
 def set_paper_rcs2():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=11)
   rc('figure', figsize=(3.33,2.22))
   rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_rcs():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Times'],'size':20})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=14)
   rc('figure', figsize=(7,5))
   rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_rcs3():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Times'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=14)
   rc('figure', figsize=(6,4))
   rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -129,63 +129,63 @@ def set_rcs3():
   rc('lines', linewidth=0.5)
 
 def set_rcs2():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Times'],'size':12})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=7)
   rc('figure', figsize=(17.92,5.02))
   rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_habib():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':12})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=11)
   rc('figure', figsize=(7.92,3.02))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_habib3():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':11})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(5.92,3.22))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_fairness():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=9.5)
   rc('figure', figsize=(4.65,2.72))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_habib2():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':16})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=12)
   rc('figure', figsize=(12,6.5))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_Erdos():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(10,4))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs_Erdos2():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(9,2.75))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)

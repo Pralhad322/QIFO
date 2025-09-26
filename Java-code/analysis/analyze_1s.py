@@ -40,11 +40,6 @@ def analyze_flow_completion():
     with open(run_folder_path + '/flow_completion.csv.log') as file:
         reader = csv.reader(file)
 
-        # To enable preliminary read to determine size:
-        # data = list(reader)
-        # row_count = len(data)
-
-        # Column lists
         flow_ids = []
         source_ids = []
         target_ids = []
@@ -54,7 +49,7 @@ def analyze_flow_completion():
         end_time = []
         duration = []
         completed = []
-
+        finished_flows = 0
         print("Reading in flow completion log file...")
 
         # Read in column lists
@@ -106,6 +101,7 @@ def analyze_flow_completion():
                         (range_high[j] == -1 or (range_high_eq[j] == 0 and total_size_bytes[i] < range_high[j]) or (range_high_eq[j] == 1 and total_size_bytes[i] <= range_high[j]))
                 ):
                     if completed[i]:
+                        finished_flows += 1
                         range_num_finished_flows[j] += 1
                         range_completed_duration[j].append(duration[i])
                         range_completed_throughput[j].append(total_size_bytes[i] * 8 / duration[i])
@@ -145,7 +141,7 @@ def analyze_flow_completion():
         with open(analysis_folder_path + '/flow_completion.statistics', 'w+') as outfile:
             for key, value in sorted(statistics.items()):
                 outfile.write(str(key) + "=" + str(value) + "\n")
-
+            outfile.write("general_num_finished_flows=" + str(finished_flows) + "\n")
 
 ##################################
 # Analyze port utilization

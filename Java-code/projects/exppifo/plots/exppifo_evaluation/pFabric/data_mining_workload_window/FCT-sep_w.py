@@ -55,7 +55,7 @@ set_paper_FCT()
 
 import re
 
-file = "pFabric_less_100KB_99th_fct_ms_dm_window.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_window/pFabric_less_100KB_99th_fct_ms_dm_window.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):
@@ -72,7 +72,7 @@ for i, line in enumerate(lines[1:]):
  
 
 
-file = "pFabric_less_100KB_mean_fct_ms_dm_window.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_window/pFabric_less_100KB_mean_fct_ms_dm_window.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):
@@ -87,7 +87,7 @@ for i, line in enumerate(lines[1:]):
         ExpPIFO_mean_small_dm_w1000000.append(float(l[7]))
     
 
-file = "pFabric_geq_1MB_mean_fct_ms_dm_window.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_window/pFabric_geq_1MB_mean_fct_ms_dm_window.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines[1:]):

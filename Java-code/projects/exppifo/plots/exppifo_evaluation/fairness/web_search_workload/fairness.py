@@ -27,7 +27,7 @@ hatches = ['////', 'xxxx', '\\\\\\\\', '----', '++++', 'oooo', '....', '**', '||
 
 
 set_paper_rcs_fairness()
-file = "fairness_sppifo_fct_queue_effect.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/fairness/web_search_workload/fairness_sppifo_fct_queue_effect.dat"
 r = open(file, 'r')
 lines = r.readlines()[1:]
 for i, line in enumerate(lines):

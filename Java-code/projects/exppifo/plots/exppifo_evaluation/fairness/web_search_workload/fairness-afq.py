@@ -34,7 +34,7 @@ RARA32_ws=[]
 import seaborn as sns
 
 set_paper_rcs_fairness()
-file = "fairness_afq_fct_queue_effect.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/fairness/web_search_workload/fairness_afq_fct_queue_effect.dat"
 r = open(file, 'r')
 lines = r.readlines()[1:]
 for i, line in enumerate(lines):

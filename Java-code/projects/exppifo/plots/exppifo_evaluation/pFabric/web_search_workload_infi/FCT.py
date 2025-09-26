@@ -22,7 +22,7 @@ PIFO_large_ws=[]
 
 
 
-file = "pFabric_less_100KB_99th_fct_ms_ws_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/pFabric_less_100KB_99th_fct_ms_ws_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
@@ -33,7 +33,7 @@ for i, line in enumerate(lines):
 
 
    
-file = "pFabric_less_100KB_mean_fct_ms_ws_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/pFabric_less_100KB_mean_fct_ms_ws_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
@@ -43,7 +43,7 @@ for i, line in enumerate(lines):
         ExpPIFO_mean_small_ws.append(float(l[5]))
 
 
-file = "pFabric_geq_1MB_mean_fct_ms_ws_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/pFabric_geq_1MB_mean_fct_ms_ws_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):

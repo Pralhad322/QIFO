@@ -2,7 +2,11 @@ package ch.ethz.systems.netbench.xpt.ports.PIFO;
 
 import ch.ethz.systems.netbench.core.Simulator;
 import ch.ethz.systems.netbench.core.log.SimulationLogger;
-import ch.ethz.systems.netbench.core.network.*;
+import ch.ethz.systems.netbench.core.network.Link;
+import ch.ethz.systems.netbench.core.network.NetworkDevice;
+import ch.ethz.systems.netbench.core.network.OutputPort;
+import ch.ethz.systems.netbench.core.network.Packet;
+import ch.ethz.systems.netbench.core.network.PacketDispatchedEvent;
 import ch.ethz.systems.netbench.ext.basic.IpHeader;
 import ch.ethz.systems.netbench.xpt.tcpbase.FullExtTcpPacket;
 
@@ -24,38 +28,29 @@ public class PIFOOutputPort extends OutputPort {
     @Override
     public void enqueue(Packet packet) {
 
-        // If it is not sending, then the queue is empty at the moment,
-        // so this packet can be immediately send
         if (!getIsSending()) {
-
-            // Link is now being utilized
             getLogger().logLinkUtilized(true);
-
-            // Add event when sending is finished
             Simulator.registerEvent(new PacketDispatchedEvent(
                     (long)((double)packet.getSizeBit() / getLink().getBandwidthBitPerNs()),
                     packet,
                     this
             ));
 
-            // It is now sending again
             setIsSending();
 
-        } else { // If it is still sending, the packet is added to the queue, making it non-empty
+        } else {
 
-            // Enqueue to the PIFO queue
             PIFOQueue pq = (PIFOQueue) getQueue();
             FullExtTcpPacket droppedPacket = (FullExtTcpPacket)pq.offerPacket(packet);
+            increaseBufferOccupiedBits(packet.getSizeBit());
 
             if (droppedPacket == null) {
 
-                // Update buffer size with enqueued packet
-                increaseBufferOccupiedBits(packet.getSizeBit());
                 getLogger().logQueueState(pq.size(), getBufferOccupiedBits());
 
             } else {
-
-                // Logging dropped packet
+                decreaseBufferOccupiedBits(droppedPacket.getSizeBit());
+                getLogger().logQueueState(pq.size(), getBufferOccupiedBits());
                 SimulationLogger.increaseStatisticCounter("PACKETS_DROPPED");
 
                 // add logic to get packet drops based on flow size information

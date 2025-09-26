@@ -42,18 +42,18 @@ def writeout(filename_base, tight=True):
 def set_leg_fontsize(size):
   rc('legend', fontsize=size)
 def set_paper_FCT():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':13})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=8.5)
   rc('figure', figsize=(4.65,2.82))
   #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
   rc('axes', linewidth=0.5)
   rc('lines', linewidth=0.5)
 def set_paper_rcs():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':11})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=10)
   rc('figure', figsize=(3.33,2.22))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -61,9 +61,9 @@ def set_paper_rcs():
   rc('lines', linewidth=0.5)
 
 def set_rcs():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Times'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=12)
   rc('figure', figsize=(7,5))
   rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)
@@ -73,9 +73,9 @@ def set_rcs():
 
 
 def set_paper_rcs_fairness():
-  rc('font',**{'family':'sans-serif','sans-serif':['Helvetica'],
+  rc('font',**{'family':'sans-serif','sans-serif':['DejaVu Sans', 'Liberation Sans', 'Arial', 'sans-serif'],
                'serif':['Helvetica'],'size':14})
-  rc('text', usetex=True)
+  rc('text', usetex=False)
   rc('legend', fontsize=9.5)
   rc('figure', figsize=(4.65,3.02))
 #  rc('figure.subplot', left=0.10, top=0.90, bottom=0.12, right=0.95)

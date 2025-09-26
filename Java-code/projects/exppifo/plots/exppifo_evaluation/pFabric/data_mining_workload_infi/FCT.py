@@ -17,7 +17,7 @@ PIFO_mean_small_dm=[]
 PIFO_large_dm=[]
 
 
-file = "pFabric_less_100KB_99th_fct_ms_dm_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_infi/pFabric_less_100KB_99th_fct_ms_dm_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
@@ -27,7 +27,7 @@ for i, line in enumerate(lines):
         ExpPIFO_99FCT_dm.append(float(l[5]))
 
 
-file = "pFabric_less_100KB_mean_fct_ms_dm_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_infi/pFabric_less_100KB_mean_fct_ms_dm_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
@@ -37,7 +37,7 @@ for i, line in enumerate(lines):
         ExpPIFO_mean_small_dm.append(float(l[5]))
     
 
-file = "pFabric_geq_1MB_mean_fct_ms_dm_infiQueueSize.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/data_mining_workload_infi/pFabric_geq_1MB_mean_fct_ms_dm_infiQueueSize.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):

@@ -19,42 +19,51 @@ PIFO_99FCT_ws=[]
 PIFO_mean_small_ws=[]
 PIFO_large_ws=[]
 
+QIFO_99FCT_ws=[]
+QIFO_mean_small_ws=[]
+QIFO_large_ws=[]
+
+
 set_paper_FCT()
-file = "pFabric_less_100KB_99th_fct_ms_ws_8queue.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/pFabric_less_100KB_99th_fct_ms_ws_8queue.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
-    l=re.findall("[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
+    l=re.findall(r"[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
     if len(l)>1:
         PIFO_99FCT_ws.append(float(l[3]))
         SPPIFO_99FCT_ws.append(float(l[4]))
-        ExpPIFO_99FCT_ws.append(float(l[5]))    
+        ExpPIFO_99FCT_ws.append(float(l[5]))  
+        QIFO_99FCT_ws.append(float(l[6]))
 
    
-file = "pFabric_less_100KB_mean_fct_ms_ws_8queue.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/pFabric_less_100KB_mean_fct_ms_ws_8queue.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
-    l=re.findall("[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
+    l=re.findall(r"[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
     if len(l)>1:
         PIFO_mean_small_ws.append(float(l[3]))
         SPPIFO_mean_small_ws.append(float(l[4]))
         ExpPIFO_mean_small_ws.append(float(l[5]))
+        QIFO_mean_small_ws.append(float(l[6]))
 
-file = "pFabric_geq_1MB_mean_fct_ms_ws_8queue.dat"
+file = "projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload/pFabric_geq_1MB_mean_fct_ms_ws_8queue.dat"
 r = open(file, 'r')
 lines = r.readlines()
 for i, line in enumerate(lines):
-    l=re.findall("[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
+    l=re.findall(r"[-+]?[.]?[\d]+(?:,\d\d\d)*[\.]?\d*(?:[eE][-+]?\d+)?", line)
     if len(l)>1:
         PIFO_large_ws.append(float(l[3]))
         SPPIFO_large_ws.append(float(l[4]))
         ExpPIFO_large_ws.append(float(l[5]))
+        QIFO_large_ws.append(float(l[6]))
 
 fig, axs = plt.subplots(1,1)
 axs.plot(SPPIFO_mean_small_ws,label="SPPIFO",color='tab:blue', lw=1.75,marker='D', ls='--',ms=6, mfc='none')
 axs.plot(PIFO_mean_small_ws,label="PIFO",color='tab:red', lw=1.75,marker='s', ls=':',ms=6, mfc='none')
 axs.plot(ExpPIFO_mean_small_ws,label="Exp-PIFO",color='tab:green', lw=1.75,marker='o',ms=6, mfc='none')
+axs.plot(QIFO_mean_small_ws,label="QIFO",color='tab:orange', lw=1.75,marker='^', ls='-',ms=6, mfc='none')
 xlabeles=[0.2,0.3,0.4,0.5,0.6,0.7,0.8]
 axs.grid(color='black', ls = '--',dashes=(5, 15), lw = 0.2,alpha=0.65)
 axs.set_xlabel('Load')
@@ -75,6 +84,7 @@ fig, axs = plt.subplots(1,1)
 axs.plot(SPPIFO_99FCT_ws,label="SPPIFO",color='tab:blue', lw=1.75,marker='D', ls='--',ms=6, mfc='none')
 axs.plot(PIFO_99FCT_ws,label="PIFO",color='tab:red', lw=1.75,marker='s', ls=':',ms=6, mfc='none')
 axs.plot(ExpPIFO_99FCT_ws,label="Exp-PIFO",color='tab:green', lw=1.75,marker='o',ms=6, mfc='none')
+axs.plot(QIFO_99FCT_ws,label="QIFO",color='tab:orange', lw=1.75,marker='^', ls='-',ms=6, mfc='none')
 xlabeles=[0.2,0.3,0.4,0.5,0.6,0.7,0.8]
 axs.grid(color='black', ls = '--',dashes=(5, 15), lw = 0.2,alpha=0.65)
 axs.set_xlabel('Load')
@@ -95,6 +105,7 @@ fig, axs = plt.subplots(1,1)
 axs.plot(SPPIFO_large_ws,label="SPPIFO",color='tab:blue', lw=1.75,marker='D', ls='--',ms=6, mfc='none')
 axs.plot(PIFO_large_ws,label="PIFO",color='tab:red', lw=1.75,marker='s', ls=':',ms=6, mfc='none')
 axs.plot(ExpPIFO_large_ws,label="Exp-PIFO",color='tab:green', lw=1.75,marker='o',ms=6, mfc='none')
+axs.plot(QIFO_large_ws,label="QIFO",color='tab:orange', lw=1.75,marker='^', ls='-',ms=6, mfc='none')
 xlabeles=[0.2,0.3,0.4,0.5,0.6,0.7,0.8]
 axs.grid(color='black', ls = '--',dashes=(5, 15), lw = 0.2,alpha=0.65)
 axs.set_xlabel('Load')

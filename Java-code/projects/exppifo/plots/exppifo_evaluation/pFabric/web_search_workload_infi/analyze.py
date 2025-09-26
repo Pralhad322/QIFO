@@ -132,15 +132,15 @@ if __name__ == '__main__':
         #         FCTs[row][3]=line.split("=")[1].split("\n")[0]
         #         break
         # r.close()
-          file = "temp/exppifo/exppifo_evaluation/pFabric/web_search_workload_infi/"+str(x)+"/EXPPIFO/analysis/flow_completion.statistics"
-          r = open(file, 'r')
-          lines = r.readlines()
-          for i, line in enumerate(lines):
-              if "less_100KB_mean_fct_ms" in line:
-                  FCTs[row][4]=line.split("=")[1].split("\n")[0]
-                  break
-          r.close()
-          row = row + 1
+         file = "temp/exppifo/exppifo_evaluation/pFabric/web_search_workload_infi/"+str(x)+"/EXPPIFO/analysis/flow_completion.statistics"
+         r = open(file, 'r')
+         lines = r.readlines()
+         for i, line in enumerate(lines):
+             if "less_100KB_mean_fct_ms" in line:
+                 FCTs[row][4]=line.split("=")[1].split("\n")[0]
+                 break
+         r.close()
+         row = row + 1
 
     w = open('projects/exppifo/plots/exppifo_evaluation/pFabric/web_search_workload_infi/pFabric_less_100KB_mean_fct_ms_ws_infiQueueSize.dat', 'w')
     w.write("#    TCP    DCTCP    PIFO    SPPIFO    EXPPIFO\n")

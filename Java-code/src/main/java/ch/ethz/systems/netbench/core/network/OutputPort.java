@@ -1,11 +1,9 @@
 package ch.ethz.systems.netbench.core.network;
 
+import java.util.Queue;
+
 import ch.ethz.systems.netbench.core.Simulator;
 import ch.ethz.systems.netbench.core.log.PortLogger;
-import ch.ethz.systems.netbench.core.log.SimulationLogger;
-import ch.ethz.systems.netbench.xpt.tcpbase.FullExtTcpPacket;
-
-import java.util.Queue;
 
 
 /**
@@ -106,7 +104,7 @@ public abstract class OutputPort {
 
             // Register when the packet is actually dispatched
             Simulator.registerEvent(new PacketDispatchedEvent(
-                    (long)((double)packet.getSizeBit() / link.getBandwidthBitPerNs()),
+                    (long)((double)packetFromQueue.getSizeBit() / link.getBandwidthBitPerNs()),
                     packetFromQueue,
                     this
             ));
